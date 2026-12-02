@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rhiana's Radiant Rooms LLC™ | Clean &amp; Serene Residential &amp; Commercial Cleaning — Cleveland, OH</title>
+  <meta name="description" content="Get your space Clean &amp; Serene with Rhiana's Radiant Rooms LLC™. Residential deep cleaning, room organization, glass &amp; tile restoration, online appointment scheduling, and flexible scheduled payments in Cleveland, Lakewood, Westlake &amp; Pepper Pike, OH." />
+  <link rel="icon" type="image/jpeg" href="./assets/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Interactive Mockup Banner -->
+  <div class="mockup-banner">
+    <div class="mockup-banner-inner">
+      <span class="mockup-pill">Interactive Website Preview</span>
+      <span>Custom design mockup for <strong>Rhiana's Radiant Rooms LLC™</strong> — test the Before/After sliders, Appointment Calendar &amp; Payment Scheduler live!</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="Rhiana's Radiant Rooms LLC Home">
+        <img src="./assets/images/logo.jpg" alt="Rhiana's Radiant Rooms LLC Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Rhiana's Radiant Rooms</span>
+          <span class="brand-llc">
+            <span class="llc-tag">LLC™</span>
+            <span>Clean &amp; Serene</span>
+          </span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#transformations">Before &amp; Afters</a>
+        <a href="#booking">Schedule &amp; Payments</a>
+        <a href="#reviews">Reviews (5.0★)</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#booking" class="btn btn-primary btn-sm">Book &amp; Pay ✨</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
+          ☰ Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="trust-pill">
+            <span class="trust-stars">★★★★★</span>
+            <span>100% Recommended on Facebook · Registered LLC™</span>
+          </div>
+
+          <h1>
+            Get Your Space<br />
+            <span class="script-accent">Clean &amp; Serene</span> ✨
+          </h1>
+
+          <p class="hero-lead">
+            From sparkling shower glass and deep-scrubbed tile grout to complete room organization resets — <strong>Rhiana's Radiant Rooms LLC™</strong> brings detail-driven care, easy online scheduling, and flexible scheduled payments to homes across Northeast Ohio.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#booking" class="btn btn-primary">Schedule Appointment ✨</a>
+            <a href="#booking" class="btn btn-blue" data-jump-pay="true" id="heroSchedulePayBtn">Schedule a Payment 💳</a>
+            <a href="#transformations" class="btn btn-outline">See Real Before &amp; Afters</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-chip">
+              <strong>100% Rated</strong>
+              <span>5 out of 5 Client Reviews</span>
+            </div>
+            <div class="highlight-chip">
+              <strong>LLC™ Trademarked</strong>
+              <span>Trusted Local Business</span>
+            </div>
+            <div class="highlight-chip">
+              <strong>Flexible Pay</strong>
+              <span>Zelle · Cash App · Venmo · Card</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap">
+          <div class="hero-mascot-card">
+            <img src="./assets/images/logo.jpg" alt="Rhiana's Radiant Rooms LLC Mascot Logo" class="hero-logo-img" />
+
+            <div class="floating-badge badge-top-right">
+              <div class="badge-icon gold">✨</div>
+              <div>
+                <div>Registered LLC™</div>
+                <small style="color: var(--ink-500); font-weight: 600;">Trademarked Brand</small>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <div class="badge-icon blue">📅</div>
+              <div>
+                <div>Auto-Pay &amp; Booking</div>
+                <small style="color: var(--ink-500); font-weight: 600;">Weekly · Bi-Weekly · Monthly</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Area Strip -->
+    <div class="area-strip">
+      <div class="container area-strip-inner">
+        <div class="area-label">
+          <span>📍 Proudly Serving Northeast Ohio:</span>
+        </div>
+        <div class="area-pills">
+          <span class="area-pill">Cleveland, OH</span>
+          <span class="area-pill">Lakewood, OH</span>
+          <span class="area-pill">Westlake, OH</span>
+          <span class="area-pill">Pepper Pike, OH</span>
+          <span class="area-pill">&amp; Surrounding Suburbs</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Services &amp; Packages</span>
+          <h2>Every Nook, Cranny &amp; Corner Covered</h2>
+          <p>Choose a one-time reset or lock in automatic savings with weekly, bi-weekly, or monthly scheduled visits.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div>
+              <div class="service-icon">🧼</div>
+              <h3>Standard Serene Clean</h3>
+              <p class="service-desc">Keep your home fresh, sanitized, and effortlessly serene on a regular schedule.</p>
+              <ul class="service-list">
+                <li>Kitchen counters, sink &amp; exterior appliances</li>
+                <li>Bathrooms sanitized &amp; mirrors polished</li>
+                <li>Full dusting, vacuuming &amp; hardwood mopping</li>
+                <li>Trash removal &amp; tidy room reset</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <div class="price-tag">Starting est.<strong>$125</strong></div>
+              <button type="button" class="btn btn-outline btn-sm book-service-btn" data-service="standard">Select &amp; Book →</button>
+            </div>
+          </article>
+
+          <article class="service-card popular">
+            <span class="popular-ribbon">Most Requested ✨</span>
+            <div>
+              <div class="service-icon">💎</div>
+              <h3>Radiant Deep Clean</h3>
+              <p class="service-desc">Top-to-bottom intensive detailing for buildup on trim, fixtures, kitchens, and baths.</p>
+              <ul class="service-list">
+                <li>Baseboards, doorframes, window sills &amp; tracks</li>
+                <li>Light switch plates &amp; ceiling light fixtures</li>
+                <li>Cabinet fronts, backsplash &amp; faucet descaling</li>
+                <li>Everything in our Standard Serene Clean</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <div class="price-tag">Starting est.<strong>$210</strong></div>
+              <button type="button" class="btn btn-primary btn-sm book-service-btn" data-service="deep">Select &amp; Book →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon">🚿</div>
+              <h3>Glass, Tile &amp; Grout Revival</h3>
+              <p class="service-desc">Erase cloudy hard-water stains, soap scum, and darkened bathroom floor grout.</p>
+              <ul class="service-list">
+                <li>Frameless &amp; textured glass shower restoration</li>
+                <li>Tile floor &amp; corner grout deep scrubbing</li>
+                <li>Porcelain vanity stain removal &amp; brass polish</li>
+                <li>Protective streak-free finish</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <div class="price-tag">Starting est.<strong>$150</strong></div>
+              <button type="button" class="btn btn-outline btn-sm book-service-btn" data-service="restoration">Select &amp; Book →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon">🧸</div>
+              <h3>Room &amp; Toy Room Organization</h3>
+              <p class="service-desc">Turn overwhelming clutter into calm, functional storage zones for the whole family.</p>
+              <ul class="service-list">
+                <li>Playrooms, bedrooms, closets &amp; pantries</li>
+                <li>Designated cube &amp; bin storage systems</li>
+                <li>Dresser, vanity &amp; surface decluttering</li>
+                <li>Deep floor clean underneath &amp; behind furniture</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <div class="price-tag">Starting est.<strong>$175</strong></div>
+              <button type="button" class="btn btn-outline btn-sm book-service-btn" data-service="organization">Select &amp; Book →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon">🔑</div>
+              <h3>Move-In / Move-Out Clean</h3>
+              <p class="service-desc">Inspection-ready resets for homeowners, tenants, landlords, and duplex units.</p>
+              <ul class="service-list">
+                <li>Inside cabinets, drawers, closets &amp; pantry</li>
+                <li>Interior refrigerator &amp; oven detailing</li>
+                <li>Walls spot-treated, trim, windows &amp; sills</li>
+                <li>Sanitized bathrooms &amp; gleaming floors</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <div class="price-tag">Starting est.<strong>$265</strong></div>
+              <button type="button" class="btn btn-outline btn-sm book-service-btn" data-service="move">Select &amp; Book →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon">🏢</div>
+              <h3>Small Business &amp; Janitorial</h3>
+              <p class="service-desc">Reliable, LLC-insured recurring cleaning for offices, salons, studios &amp; storefronts.</p>
+              <ul class="service-list">
+                <li>Lobby, workstations, breakrooms &amp; restrooms</li>
+                <li>After-hours or weekend flexible slots</li>
+                <li>Automated monthly or bi-weekly invoicing</li>
+                <li>Consistent solo-owner quality control</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <div class="price-tag">Starting est.<strong>$160</strong></div>
+              <button type="button" class="btn btn-outline btn-sm book-service-btn" data-service="janitorial">Select &amp; Book →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Before & After Transformations -->
+    <section class="section section-alt" id="transformations">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow blue">100% Real Client Results</span>
+          <h2>Drag the Slider to See the Difference</h2>
+          <p>Every photo below is real work by Rhiana across Cleveland, Lakewood &amp; Westlake — slide left or right to compare Before &amp; After.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter Before and After Photos">
+          <button type="button" class="filter-btn active" data-filter="all">All Transformations (7)</button>
+          <button type="button" class="filter-btn" data-filter="organization">Organization &amp; Kitchen</button>
+          <button type="button" class="filter-btn" data-filter="glass">Glass Showers</button>
+          <button type="button" class="filter-btn" data-filter="detail">Tile, Vanity &amp; Fixtures</button>
+        </div>
+
+        <div class="ba-grid" id="baGrid">
+          <!-- Featured Spotlight: Toy Room Organization Reset -->
+          <article class="ba-card featured-wide" data-category="organization">
+            <div class="ba-viewport">
+              <img src="./assets/images/toyroom_after.jpg" alt="Organized kids room with clean hardwood floor" class="ba-img" />
+              <div class="ba-before-wrap">
+                <img src="./assets/images/toyroom_before.jpg" alt="Cluttered toy room floor before organization" class="ba-img" />
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After ✨</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Compare Toy Room Before and After" />
+            </div>
+            <div class="ba-body">
+              <span class="ba-tag">Featured Full-Room Reset · Organization</span>
+              <h3>Kids' Toy Room Complete Reset &amp; Hardwood Shine</h3>
+              <p>"This toy room got a complete reset! By creating designated storage zones and organizing items in a way that makes sense for the family, this room is ready for play and relaxation."</p>
+              <div class="ba-quick-btns">
+                <button type="button" class="ba-mini-btn" data-pos="92">Show Before</button>
+                <button type="button" class="ba-mini-btn" data-pos="50">50/50 Split</button>
+                <button type="button" class="ba-mini-btn" data-pos="8">Show After ✨</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pair 2: Frameless Glass Shower -->
+          <article class="ba-card" data-category="glass">
+            <div class="ba-viewport">
+              <img src="./assets/images/shower_glass_after.jpg" alt="Crystal clear glass shower door after deep clean" class="ba-img" />
+              <div class="ba-before-wrap">
+                <img src="./assets/images/shower_glass_before.jpg" alt="Cloudy soap scum on glass shower door before cleaning" class="ba-img" />
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After ✨</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Compare Frameless Glass Shower Before and After" />
+            </div>
+            <div class="ba-body">
+              <span class="ba-tag">Hard-Water &amp; Soap Scum</span>
+              <h3>Frameless Glass Shower Revival</h3>
+              <p>Heavy cloudy mineral buildup restored to crystal-clear, streak-free glass.</p>
+              <div class="ba-quick-btns">
+                <button type="button" class="ba-mini-btn" data-pos="92">Before</button>
+                <button type="button" class="ba-mini-btn" data-pos="8">After ✨</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pair 3: Vanity & Gold Faucet -->
+          <article class="ba-card" data-category="detail">
+            <div class="ba-viewport">
+              <img src="./assets/images/vanity_after.jpg" alt="Spotless white bathroom vanity and polished brass faucet" class="ba-img" />
+              <div class="ba-before-wrap">
+                <img src="./assets/images/vanity_before.jpg" alt="Stained bathroom vanity sink before cleaning" class="ba-img" />
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After ✨</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Compare Bathroom Vanity Before and After" />
+            </div>
+            <div class="ba-body">
+              <span class="ba-tag">Bathroom Detailing</span>
+              <h3>Vanity &amp; Brass Faucet Polish</h3>
+              <p>Stubborn countertop ring stains erased and brass hardware polished to a mirror finish.</p>
+              <div class="ba-quick-btns">
+                <button type="button" class="ba-mini-btn" data-pos="92">Before</button>
+                <button type="button" class="ba-mini-btn" data-pos="8">After ✨</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pair 4: Kitchen Refrigerator Deep Clean -->
+          <article class="ba-card" data-category="organization">
+            <div class="ba-viewport">
+              <img src="./assets/images/fridge_after.jpg" alt="Sparkling clean interior refrigerator shelves and crisper" class="ba-img" />
+              <div class="ba-before-wrap">
+                <img src="./assets/images/fridge_before.jpg" alt="Refrigerator shelf with spills before deep clean" class="ba-img" />
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After ✨</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Compare Kitchen Refrigerator Before and After" />
+            </div>
+            <div class="ba-body">
+              <span class="ba-tag">Kitchen Deep Clean</span>
+              <h3>Refrigerator Sanitization &amp; Reset</h3>
+              <p>Sticky spills and crumbs removed from every shelf, seal, and crisper drawer.</p>
+              <div class="ba-quick-btns">
+                <button type="button" class="ba-mini-btn" data-pos="92">Before</button>
+                <button type="button" class="ba-mini-btn" data-pos="8">After ✨</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pair 5: Gold-Framed Shower Door -->
+          <article class="ba-card" data-category="glass">
+            <div class="ba-viewport">
+              <img src="./assets/images/gold_shower_after.jpg" alt="Clean textured shower glass and gleaming gold frame" class="ba-img" />
+              <div class="ba-before-wrap">
+                <img src="./assets/images/gold_shower_before.jpg" alt="Heavy buildup on textured shower glass before cleaning" class="ba-img" />
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After ✨</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Compare Gold Framed Shower Door Before and After" />
+            </div>
+            <div class="ba-body">
+              <span class="ba-tag">Shower Track &amp; Glass</span>
+              <h3>Textured Glass &amp; Gold Trim</h3>
+              <p>Years of lower-door buildup and track grime lifted without scratching delicate trim.</p>
+              <div class="ba-quick-btns">
+                <button type="button" class="ba-mini-btn" data-pos="92">Before</button>
+                <button type="button" class="ba-mini-btn" data-pos="8">After ✨</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pair 6: Westlake Tile & Grout -->
+          <article class="ba-card" data-category="detail">
+            <div class="ba-viewport">
+              <img src="./assets/images/tile_after.jpg" alt="Bright clean octagon bathroom tile and restored grout" class="ba-img" />
+              <div class="ba-before-wrap">
+                <img src="./assets/images/tile_before.jpg" alt="Darkened bathroom tile grout lines before scrubbing" class="ba-img" />
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After ✨</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Compare Bathroom Tile and Grout Before and After" />
+            </div>
+            <div class="ba-body">
+              <span class="ba-tag">Westlake, OH · Floor Detailing</span>
+              <h3>Octagon Tile &amp; Grout Deep Scrub</h3>
+              <p>Hand-detailed grout lines, baseboards, and tight corners around bathroom fixtures.</p>
+              <div class="ba-quick-btns">
+                <button type="button" class="ba-mini-btn" data-pos="92">Before</button>
+                <button type="button" class="ba-mini-btn" data-pos="8">After ✨</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pair 7: Ceiling Light Fixture Detail -->
+          <article class="ba-card" data-category="detail">
+            <div class="ba-viewport">
+              <img src="./assets/images/fixture_after.jpg" alt="Crisp dust-free matte black ceiling light fixture" class="ba-img" />
+              <div class="ba-before-wrap">
+                <img src="./assets/images/fixture_before.jpg" alt="Dust-coated ceiling light fixture before detailing" class="ba-img" />
+              </div>
+              <span class="ba-label ba-label-before">Before</span>
+              <span class="ba-label ba-label-after">After ✨</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+              <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Compare Ceiling Pendant Light Before and After" />
+            </div>
+            <div class="ba-body">
+              <span class="ba-tag">High-Reach Detail</span>
+              <h3>Pendant Light &amp; Trim Dusting</h3>
+              <p>Overhead fixtures, fans, switches, and sills — the overlooked details that transform a room.</p>
+              <div class="ba-quick-btns">
+                <button type="button" class="ba-mini-btn" data-pos="92">Before</button>
+                <button type="button" class="ba-mini-btn" data-pos="8">After ✨</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Appointment Scheduler & Payment Scheduler Hub -->
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Online Scheduling &amp; Payments</span>
+          <h2>Schedule Your Cleaning &amp; Set Up Payments</h2>
+          <p>Pick an open appointment slot, customize your home details, and pay or schedule automatic payments via <strong>Zelle, Cash App, Venmo, Apple Pay, or Card</strong>.</p>
+        </div>
+
+        <!-- Mode Switcher: Full Appointment + Payment vs. Existing Client Schedule Payment -->
+        <div class="portal-mode-bar" role="tablist" aria-label="Booking or Payment Mode">
+          <button type="button" class="portal-mode-btn active" id="modeBookAndPay" data-mode="full">
+            📅 Book Appointment + Schedule Payment
+          </button>
+          <button type="button" class="portal-mode-btn" id="modePayOnly" data-mode="payonly">
+            💳 Existing Client: Schedule / Pay Invoice
+          </button>
+        </div>
+
+        <form id="bookingForm" class="booking-layout" novalidate>
+          <!-- Left Column: Step 1 & 2 (Appointment Details OR Invoice Details) -->
+          <div class="panel-card">
+            <!-- Full Appointment Scheduler Fields -->
+            <div id="schedulerFields">
+              <div class="panel-step-header">
+                <span class="step-badge">1</span>
+                <div>
+                  <h3>Choose Service, Home Size &amp; Date</h3>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="serviceSelect">Cleaning Package</label>
+                <select id="serviceSelect" class="input-control">
+                  <option value="standard">Standard Serene Clean (from $125)</option>
+                  <option value="deep" selected>Radiant Deep Clean — Most Popular (from $210)</option>
+                  <option value="restoration">Glass, Tile &amp; Grout Revival (from $150)</option>
+                  <option value="organization">Room / Toy Room Organization Reset (from $175)</option>
+                  <option value="move">Move-In / Move-Out Full Clean (from $265)</option>
+                  <option value="janitorial">Small Business / Janitorial Care (from $160)</option>
+                </select>
+              </div>
+
+              <div class="form-group form-row-2">
+                <div>
+                  <label class="form-label" for="bedroomsSelect">Bedrooms / Rooms</label>
+                  <select id="bedroomsSelect" class="input-control">
+                    <option value="1">1 Bedroom / Studio</option>
+                    <option value="2">2 Bedrooms</option>
+                    <option value="3" selected>3 Bedrooms</option>
+                    <option value="4">4 Bedrooms</option>
+                    <option value="5">5+ Bedrooms</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label" for="bathroomsSelect">Bathrooms</label>
+                  <select id="bathroomsSelect" class="input-control">
+                    <option value="1">1 Bathroom</option>
+                    <option value="2" selected>2 Bathrooms</option>
+                    <option value="3">3 Bathrooms</option>
+                    <option value="4">4+ Bathrooms</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">Visit Frequency (Auto-Applies Recurring Discount)</span>
+                <div class="freq-grid" id="freqGrid">
+                  <button type="button" class="freq-pill" data-freq="once">
+                    <strong>One-Time</strong>
+                    <span>Standard Rate</span>
+                  </button>
+                  <button type="button" class="freq-pill" data-freq="weekly">
+                    <strong>Weekly</strong>
+                    <span>Save 15%</span>
+                  </button>
+                  <button type="button" class="freq-pill active" data-freq="biweekly">
+                    <strong>Bi-Weekly</strong>
+                    <span>Save 10% ★</span>
+                  </button>
+                  <button type="button" class="freq-pill" data-freq="monthly">
+                    <strong>Monthly</strong>
+                    <span>Save 5%</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">Optional Detail Add-Ons</span>
+                <div class="addons-grid">
+                  <label class="addon-item">
+                    <input type="checkbox" class="addon-check" data-price="35" data-name="Inside Refrigerator" />
+                    <span>Inside Fridge (+$35)</span>
+                  </label>
+                  <label class="addon-item">
+                    <input type="checkbox" class="addon-check" data-price="35" data-name="Inside Oven" />
+                    <span>Inside Oven (+$35)</span>
+                  </label>
+                  <label class="addon-item">
+                    <input type="checkbox" class="addon-check" data-price="30" data-name="Window Sills &amp; Tracks" />
+                    <span>Window Sills (+$30)</span>
+                  </label>
+                  <label class="addon-item">
+                    <input type="checkbox" class="addon-check" data-price="45" data-name="Closet / Toy Zone Reset" />
+                    <span>Closet / Toy Zone (+$45)</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">Select Appointment Date &amp; Arrival Window</span>
+                <div class="calendar-box">
+                  <div class="cal-header">
+                    <button type="button" class="cal-nav-btn" id="calPrevBtn" aria-label="Previous Month">‹</button>
+                    <span class="cal-month-label" id="calMonthLabel">Month Year</span>
+                    <button type="button" class="cal-nav-btn" id="calNextBtn" aria-label="Next Month">›</button>
+                  </div>
+                  <div class="cal-weekdays">
+                    <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                  </div>
+                  <div class="cal-days" id="calDaysGrid"></div>
+                </div>
+
+                <div class="slots-grid" id="slotsGrid">
+                  <button type="button" class="slot-btn active" data-slot="9:00 AM">9:00 AM</button>
+                  <button type="button" class="slot-btn" data-slot="11:30 AM">11:30 AM</button>
+                  <button type="button" class="slot-btn" data-slot="2:00 PM">2:00 PM</button>
+                  <button type="button" class="slot-btn" data-slot="4:30 PM">4:30 PM</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Existing Client Payment-Only Fields (Hidden by default) -->
+            <div id="invoiceFields" style="display: none;">
+              <div class="panel-step-header">
+                <span class="step-badge">1</span>
+                <div>
+                  <h3>Schedule or Pay Your Cleaning Invoice</h3>
+                </div>
+              </div>
+
+              <div class="form-group form-row-2">
+                <div>
+                  <label class="form-label" for="invoiceAmount">Quoted / Invoice Amount ($)</label>
+                  <input type="number" id="invoiceAmount" class="input-control" min="25" step="5" value="165" />
+                </div>
+                <div>
+                  <label class="form-label" for="invoicePayDate">Scheduled Payment Date</label>
+                  <input type="date" id="invoicePayDate" class="input-control" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="invoiceFreqSelect">Payment Recurrence</label>
+                <select id="invoiceFreqSelect" class="input-control">
+                  <option value="once">One-Time Scheduled Payment</option>
+                  <option value="weekly">Recurring Every Week</option>
+                  <option value="biweekly" selected>Recurring Every 2 Weeks (Bi-Weekly)</option>
+                  <option value="monthly">Recurring Monthly (1st / Chosen Date)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="invoiceRef">Service Address or Invoice Note</label>
+                <input type="text" id="invoiceRef" class="input-control" placeholder="e.g., Lakewood Bi-Weekly Clean — 3BR Duplex" />
+              </div>
+            </div>
+
+            <!-- Shared Contact Details -->
+            <div class="panel-step-header" style="margin-top: 1.4rem;">
+              <span class="step-badge">2</span>
+              <div>
+                <h3>Your Contact &amp; Location</h3>
+              </div>
+            </div>
+
+            <div class="form-group form-row-2">
+              <div>
+                <label class="form-label" for="clientName">Full Name *</label>
+                <input type="text" id="clientName" class="input-control" placeholder="Jane Doe" required />
+              </div>
+              <div>
+                <label class="form-label" for="clientPhone">Mobile Phone (for SMS Reminders) *</label>
+                <input type="tel" id="clientPhone" class="input-control" placeholder="(216) 555-0199" required />
+              </div>
+            </div>
+
+            <div class="form-group form-row-2">
+              <div>
+                <label class="form-label" for="clientEmail">Email Address *</label>
+                <input type="email" id="clientEmail" class="input-control" placeholder="you@example.com" required />
+              </div>
+              <div>
+                <label class="form-label" for="clientCity">City / Area</label>
+                <select id="clientCity" class="input-control">
+                  <option value="Cleveland, OH">Cleveland, OH</option>
+                  <option value="Lakewood, OH" selected>Lakewood, OH</option>
+                  <option value="Westlake, OH">Westlake, OH</option>
+                  <option value="Pepper Pike, OH">Pepper Pike, OH</option>
+                  <option value="Surrounding Area">Other Northeast OH Suburb</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <label class="form-label" for="clientNotes">Special Focus Areas or Entry Notes (Optional)</label>
+              <textarea id="clientNotes" class="input-control" rows="2" placeholder="Pets in home, focus on master shower glass, toy room shelves, gate code, etc."></textarea>
+            </div>
+          </div>
+
+          <!-- Right Column: Step 3 Payment Method, Schedule Timing & Live Receipt -->
+          <div class="panel-card">
+            <div class="panel-step-header">
+              <span class="step-badge">3</span>
+              <div>
+                <h3>Choose Payment App &amp; Schedule</h3>
+              </div>
+            </div>
+
+            <span class="form-label">Preferred Payment Method</span>
+            <div class="pay-methods-grid" id="payMethodsGrid">
+              <button type="button" class="pay-method-btn active" data-method="zelle">
+                <span class="pm-icon">💜</span>
+                <strong>Zelle®</strong>
+                <span>$0 Fee Bank Pay</span>
+              </button>
+              <button type="button" class="pay-method-btn" data-method="cashapp">
+                <span class="pm-icon">💚</span>
+                <strong>Cash App</strong>
+                <span>Instant $Cashtag</span>
+              </button>
+              <button type="button" class="pay-method-btn" data-method="venmo">
+                <span class="pm-icon">💙</span>
+                <strong>Venmo</strong>
+                <span>Quick Mobile Pay</span>
+              </button>
+              <button type="button" class="pay-method-btn" data-method="card">
+                <span class="pm-icon">💳</span>
+                <strong>Card / Square</strong>
+                <span>Visa · MC · Amex</span>
+              </button>
+              <button type="button" class="pay-method-btn" data-method="applepay">
+                <span class="pm-icon"></span>
+                <strong>Apple Pay</strong>
+                <span>1-Tap Express</span>
+              </button>
+              <button type="button" class="pay-method-btn" data-method="stripe">
+                <span class="pm-icon">🔁</span>
+                <strong>Auto-Invoice</strong>
+                <span>Stripe / Email Link</span>
+              </button>
+            </div>
+
+            <span class="form-label">When Should Payment Run?</span>
+            <div class="schedule-type-list" id="scheduleTypeList">
+              <label class="sched-option active">
+                <input type="radio" name="payScheduleType" value="cleaning_day" checked />
+                <div>
+                  <strong>Schedule Payment for Cleaning Day</strong>
+                  <span>Locks in your appointment now; schedules payment/reminder on service day.</span>
+                </div>
+              </label>
+              <label class="sched-option">
+                <input type="radio" name="payScheduleType" value="autopay" />
+                <div>
+                  <strong>Recurring Scheduled Auto-Pay</strong>
+                  <span>Automatically schedules payments to match your Weekly, Bi-Weekly, or Monthly plan.</span>
+                </div>
+              </label>
+              <label class="sched-option">
+                <input type="radio" name="payScheduleType" value="deposit" />
+                <div>
+                  <strong>Pay $35 Deposit Now + Schedule Balance</strong>
+                  <span>Reserves priority calendar slot today; remaining balance scheduled after clean.</span>
+                </div>
+              </label>
+              <label class="sched-option">
+                <input type="radio" name="payScheduleType" value="upfront" />
+                <div>
+                  <strong>Pay Full Amount Today</strong>
+                  <span>Complete full payment right away with instant digital receipt.</span>
+                </div>
+              </label>
+            </div>
+
+            <!-- Dynamic Wallet / Card Instructions Box -->
+            <div class="pay-detail-box" id="payDetailBox"></div>
+
+            <!-- Live Estimate & Payment Schedule Receipt -->
+            <div class="summary-receipt">
+              <div class="receipt-row">
+                <span id="sumServiceLabel">Radiant Deep Clean (3 BR / 2 BA)</span>
+                <span id="sumSubtotal">$275</span>
+              </div>
+              <div class="receipt-row discount" id="sumDiscountRow">
+                <span id="sumDiscountLabel">Bi-Weekly Plan Savings (10%)</span>
+                <span id="sumDiscountAmt">-$28</span>
+              </div>
+              <div class="receipt-row">
+                <span>Appointment Slot</span>
+                <span id="sumDateSlot">Select date</span>
+              </div>
+              <div class="receipt-row">
+                <span>Payment Rail</span>
+                <span id="sumPayMethod">Zelle®</span>
+              </div>
+              <div class="receipt-row total">
+                <span id="sumTotalDueLabel">Scheduled Total</span>
+                <span id="sumTotalAmt">$247</span>
+              </div>
+              <div class="upcoming-dates-box" id="sumUpcomingDates"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1rem;" id="confirmBookingBtn">
+              Confirm Appointment &amp; Payment Schedule ✨
+            </button>
+            <p style="text-align: center; font-size: 0.76rem; color: var(--ink-500); margin: 0.6rem 0 0;">
+              🔒 Demo Mockup Mode — No real bank or card charge is processed during preview.
+            </p>
+          </div>
+        </form>
+
+        <!-- Live Saved Mock Bookings & Scheduled Payments Preview -->
+        <div class="saved-bookings-bar hidden" id="savedBookingsBar">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;">
+            <div>
+              <strong style="font-size: 1rem;">📋 Your Scheduled Visits &amp; Payments (Live Mockup Log)</strong>
+              <span style="display: block; font-size: 0.82rem; color: var(--ink-500);">Shows how clients and Rhiana see confirmed appointments &amp; scheduled payments.</span>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="clearSavedBtn">Clear Demo Log</button>
+          </div>
+          <div class="saved-list" id="savedBookingsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 5 Real Facebook Client Reviews -->
+    <section class="section section-alt" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div class="reviews-header-badge">
+            <span>⭐⭐⭐⭐⭐</span>
+            <span>100% Recommend · 5 Verified Facebook Reviews</span>
+          </div>
+          <h2>Loved by Homeowners Across Northeast Ohio</h2>
+          <p>Real word-for-word recommendations from Rhiana's clients on Facebook.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">"Rhiana did our 3bedroom 1 bathroom upstairs duplex unit in lakewood as a deep clean/move out clean and did phenomenal. As a lakewood homeowner the dust builds up easily and can cake onto trim/walls/windows you name it. She got into every nook and cranny and truly didn’t cut any corners! Would recommend her to anyone I know!"</p>
+            </div>
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">MC</div>
+              <div>
+                <strong>Michelle Constance Corbett</strong>
+                <span>Recommends · Lakewood Deep / Move-Out Clean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">"I can't tell you what a relief it is to come home from a long day, and find that all the things that were on my checklist of things to do have disappeared. This girl has an eye for detail, and you really notice that in your kitchen, and bathroom. The places that always need to be cleaned, but everyone dreads to clean. Her prices are fair, and what she is doing is taking a load off your shoulders. Worth it."</p>
+            </div>
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">AO</div>
+              <div>
+                <strong>Ash Ostruh</strong>
+                <span>Recommends · Kitchen &amp; Bath Detail Client</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">"Every time that she cleans my apartment, it totally changes the vibe. She definitely puts her heart and soul into her work and the end result reflects that. I cannot recommend her enough."</p>
+            </div>
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">AM</div>
+              <div>
+                <strong>Alex Michalewicz</strong>
+                <span>Recommends · Recurring Apartment Clean</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">"Rhiana is a very thorough and detailed cleaner! She is a super kind and considerate person who takes pride in her work. She is very fair and reasonably priced. Would definitely recommend."</p>
+            </div>
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">SP</div>
+              <div>
+                <strong>Sasha Palacios</strong>
+                <span>Recommends · Verified Facebook Review</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">"She is amazing and knows what she is doing. She takes her time and is very efficient. Would definitely recommend."</p>
+            </div>
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">SD</div>
+              <div>
+                <strong>Shandi Doss</strong>
+                <span>Recommends · Verified Facebook Review</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card" style="background: linear-gradient(135deg, var(--blue-50), var(--pink-50)); border-color: var(--pink-100); justify-content: center; align-items: center; text-align: center;">
+            <img src="./assets/images/logo.jpg" alt="Rhiana's Radiant Rooms Logo" style="width: 74px; height: 74px; border-radius: 50%; border: 2px solid var(--pink-500);" />
+            <h3 style="margin: 0.4rem 0 0.25rem;">Follow &amp; Review on Facebook</h3>
+            <p style="margin: 0 0 0.9rem; font-size: 0.88rem; color: var(--ink-700);">See Rhiana's latest weekly cleaning reels, transformations, and open availability.</p>
+            <a href="https://www.facebook.com/people/Rhianas-Radiant-Rooms/61577877254751/" target="_blank" rel="noopener noreferrer" class="btn btn-blue btn-sm">
+              Visit Facebook Page ↗
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Contact CTA Section -->
+    <section class="section" id="contact" style="padding-bottom: 1rem;">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready for a Clean &amp; Serene Space? ✨</h2>
+            <p>Book directly online above, send Rhiana a quick message on Facebook Messenger, or email anytime for custom residential, move-out, or commercial walkthroughs.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="mailto:rhianasradiantrooms@gmail.com?subject=Cleaning%20Quote%20-%20Rhiana%27s%20Radiant%20Rooms%20LLC" class="btn btn-primary">
+              ✉️ Email Rhiana
+            </a>
+            <a href="https://www.facebook.com/people/Rhianas-Radiant-Rooms/61577877254751/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              💬 Message on Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-row">
+            <img src="./assets/images/logo.jpg" alt="Rhiana's Radiant Rooms LLC" />
+            <div>
+              <strong style="color: #ffffff; font-size: 1.08rem; display: block;">Rhiana's Radiant Rooms LLC™</strong>
+              <span style="font-size: 0.82rem; color: #94a3b8;">Registered LLC · Trademarked Cleaning &amp; Organization Service</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: #94a3b8; max-width: 400px; margin: 0;">
+            Get your space Clean &amp; Serene with detail-focused residential deep cleaning, room organization resets, and commercial janitorial services.
+          </p>
+        </div>
+
+        <div>
+          <h4>Service Areas</h4>
+          <ul class="footer-links">
+            <li>Cleveland, OH</li>
+            <li>Lakewood, OH</li>
+            <li>Westlake, OH</li>
+            <li>Pepper Pike, OH</li>
+            <li>Greater Northeast Ohio</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Connect &amp; Pay</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:rhianasradiantrooms@gmail.com">rhianasradiantrooms@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/people/Rhianas-Radiant-Rooms/61577877254751/" target="_blank" rel="noopener noreferrer">Facebook: Rhiana's Radiant Rooms</a></li>
+            <li><a href="#booking">Online Appointment Scheduler</a></li>
+            <li><a href="#booking">Zelle · Cash App · Venmo · Card Auto-Pay</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="footerYear">2026</span> Rhiana's Radiant Rooms LLC™. All rights reserved.</span>
+        <span>Clean &amp; Serene ✨ Northeast Ohio</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Confirmation Modal -->
+  <div class="modal-backdrop hidden" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-check">✓</div>
+      <span class="eyebrow" id="modalRefCode">Booking #RRR-1042</span>
+      <h3 id="modalTitle" style="margin: 0.35rem 0 0.4rem; font-size: 1.45rem;">Scheduled &amp; Confirmed! ✨</h3>
+      <p style="margin: 0; color: var(--ink-500); font-size: 0.9rem;">
+        Here is what your client confirmation &amp; scheduled payment receipt looks like:
+      </p>
+
+      <div class="modal-summary" id="modalSummaryBox"></div>
+
+      <div style="display: flex; gap: 0.65rem; justify-content: center; flex-wrap: wrap;">
+        <button type="button" class="btn btn-blue btn-sm" id="downloadIcsBtn">📅 Add to Phone Calendar (.ics)</button>
+        <button type="button" class="btn btn-primary btn-sm" id="modalCloseBtn">Done ✨</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

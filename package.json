@@ -1,0 +1,10 @@
+{
+  "name": "rhianas-radiant-rooms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official website & interactive booking/payment mockup for Rhiana's Radiant Rooms LLC",
+  "scripts": {
+    "start": "npx --yes serve -l 8090 .",
+    "verify": "node -c app.js"
+  }
+}
